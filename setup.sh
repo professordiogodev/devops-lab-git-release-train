@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Builds the Clippy team's Git world under $LAB_HOME (default: ~/git-lab). Safe to re-run: it starts over.
 set -euo pipefail
+if [ "$(id -u)" -eq 0 ] && [ -n "${SUDO_USER:-}" ]; then echo "Run this without sudo: ./setup.sh (with sudo, the files it creates belong to root)." >&2; exit 1; fi
 LAB_HOME="${LAB_HOME:-$HOME/git-lab}"
 rm -rf "$LAB_HOME"; mkdir -p "$LAB_HOME"; cd "$LAB_HOME"
 git init -q --bare -b main origin.git

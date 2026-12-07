@@ -77,6 +77,8 @@ cd devops-lab-git-release-train
 ./setup.sh
 ```
 
+Run it **without** `sudo`.
+
 It ends with:
 
 ```text

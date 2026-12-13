@@ -6,6 +6,9 @@
 | **Cost** | free |
 | **You need** | Git in your Ubuntu environment |
 
+> [!TIP]
+> **Read this the day before:** [`before.pdf`](before.pdf) is one page with the problem, the steps, the key ideas and the traps of this lab. It takes five minutes.
+
 ## How this lab works
 
 1. **Fork** this repository to your own GitHub account (button at the top right).
@@ -28,7 +31,7 @@
 
 ## 🎬 The situation
 
-<p align="center"><img src="assets/gifs/situation.gif?v=266715fe" width="300" alt="Feature branches merging into develop and a release branch going to main"></p>
+<p align="center"><img src="assets/gifs/situation.gif?v=37910962" width="300" alt="Feature branches merging into develop and a release branch going to main"></p>
 
 This week you ship Clippy 1.1.0. The team uses **Git Flow**: `develop` for work in progress, `main` for what customers run, and short-lived feature, release and hotfix branches in between. Priya and Tomas keep pushing while you work. Everything runs on your machine: a local `origin` plays the part of GitHub, and a script plays your teammates.
 
